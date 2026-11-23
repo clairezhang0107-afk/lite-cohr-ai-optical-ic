@@ -1,5 +1,412 @@
 [
   {
+    "id": "news-20261119-nvidia-and-microsoft-expand-accelerated-computin",
+    "date": "2026-11-19",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+    "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Positive",
+    "thesis_effect": "Strengthen",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "Strengthen",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261119-into-the-omniverse-how-developers-turn-ideas-int",
+    "date": "2026-11-19",
+    "source": "NVIDIA Blog",
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261119-season-s-streamings-and-savings-black-friday-dea",
+    "date": "2026-11-19",
+    "source": "NVIDIA Blog",
+    "title": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
+    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261118-nvidia-rtx-spark-compact-desktops-out-now",
+    "date": "2026-11-18",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA RTX Spark Compact Desktops Out Now",
+    "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA RTX Spark Compact Desktops Out Now",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA RTX Spark Compact Desktops Out Now",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261117-ian-buck-kicks-off-nvidia-s-week-at-sc26-as-scie",
+    "date": "2026-11-17",
+    "source": "NVIDIA Blog",
+    "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "Strengthen",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "Strengthen",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261116-nvidia-dgx-spark-developer-kit-turns-a-desk-into",
+    "date": "2026-11-16",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
+    "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261116-how-the-world-s-most-advanced-ai-infrastructure-",
+    "date": "2026-11-16",
+    "source": "NVIDIA Blog",
+    "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
+    "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Medium",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261116-lambda-boosts-ai-factory-resiliency-and-efficien",
+    "date": "2026-11-16",
+    "source": "NVIDIA Blog",
+    "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
+    "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [
+      "CPO"
+    ],
+    "architecture_layer": "Scale-up",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 CPO：Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
+    "why_it_matters": "这可能影响 Scale-up 光互联从验证走向订单的节奏，需要继续跟踪客户导入和毛利率。",
+    "impact": "Neutral",
+    "thesis_effect": "Strengthen",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
+      "industry_link": "Scale-up 光互联 / CPO-NPO-XPO",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "CW laser 订单",
+        "Nvidia / Google / Broadcom 架构路线",
+        "毛利率变化"
+      ],
+      "thesis_effect": "Strengthen",
+      "thesis_reason": "这条新闻与 Scale-up 光互联有关，可能增强光入柜和 CPO/NPO/XPO 放量假设。但仍需订单、客户导入和毛利率验证。",
+      "next_watch_item": "继续观察 Nvidia / Google / Broadcom 架构路线、CW laser 订单和客户验证节奏。"
+    }
+  },
+  {
+    "id": "news-20261116-nvidia-expands-slurm-to-bring-quantum-computing-",
+    "date": "2026-11-16",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
+    "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261116-nvidia-sweeps-mlperf-training-and-endpoints-as-v",
+    "date": "2026-11-16",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
+    "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "High",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "Strengthen",
+    "status": "Important",
+    "impact_chain": {
+      "news_event": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "Strengthen",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261116-nvidia-cuda-x-libraries-give-agents-the-tools-to",
+    "date": "2026-11-16",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
+    "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261116-cuda-at-20-how-the-platform-transformed-scientif",
+    "date": "2026-11-16",
+    "source": "NVIDIA Blog",
+    "title": "CUDA at 20: How the Platform Transformed Scientific Computing",
+    "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：CUDA at 20: How the Platform Transformed Scientific Computing",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "CUDA at 20: How the Platform Transformed Scientific Computing",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261116-nvidia-announces-rubin-hpc-a-new-gpu-to-accelera",
+    "date": "2026-11-16",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
+    "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "High",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "Strengthen",
+    "status": "Important",
+    "impact_chain": {
+      "news_event": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "Strengthen",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
     "id": "news-20261116-ai-day-seoul-brings-together-korea-s-industry-le",
     "date": "2026-11-16",
     "source": "NVIDIA Blog",
@@ -31,22 +438,22 @@
     }
   },
   {
-    "id": "news-20261113-how-ai-is-helping-care-teams-get-patients-the-ri",
+    "id": "news-20261113-ai-is-helping-care-teams-get-patients-the-right-",
     "date": "2026-11-13",
     "source": "NVIDIA Blog",
-    "title": "How AI Is Helping Care Teams Get Patients the Right Care, Sooner",
+    "title": "AI Is Helping Care Teams Get Patients the Right Care, Sooner",
     "url": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/",
     "companies": [],
     "tags": [],
     "architecture_layer": "Financial",
     "importance": "Low",
-    "summary_cn": "相关公司 相关新闻涉及 AI 光互联：How AI Is Helping Care Teams Get Patients the Right Care, Sooner",
+    "summary_cn": "相关公司 相关新闻涉及 AI 光互联：AI Is Helping Care Teams Get Patients the Right Care, Sooner",
     "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
     "impact": "Neutral",
     "thesis_effect": "No Change",
     "status": "Watch",
     "impact_chain": {
-      "news_event": "How AI Is Helping Care Teams Get Patients the Right Care, Sooner",
+      "news_event": "AI Is Helping Care Teams Get Patients the Right Care, Sooner",
       "industry_link": "待人工判断",
       "affected_companies": [
         "LITE",
@@ -92,22 +499,22 @@
     }
   },
   {
-    "id": "news-20261111-how-ai-helps-recyclers-turn-mixed-waste-into-reu",
+    "id": "news-20261111-ai-helps-recyclers-turn-mixed-waste-into-reusabl",
     "date": "2026-11-11",
     "source": "NVIDIA Blog",
-    "title": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
+    "title": "AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
     "url": "https://blogs.nvidia.com/blog/ai-recycling-startups/",
     "companies": [],
     "tags": [],
     "architecture_layer": "Financial",
     "importance": "Low",
-    "summary_cn": "相关公司 相关新闻涉及 AI 光互联：How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
+    "summary_cn": "相关公司 相关新闻涉及 AI 光互联：AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
     "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
     "impact": "Neutral",
     "thesis_effect": "No Change",
     "status": "Watch",
     "impact_chain": {
-      "news_event": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
+      "news_event": "AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
       "industry_link": "待人工判断",
       "affected_companies": [
         "LITE",
@@ -390,37 +797,6 @@
       "affected_companies": [
         "LITE",
         "COHR"
-      ],
-      "affected_kpis": [
-        "Nvidia / Google / Broadcom 架构路线"
-      ],
-      "thesis_effect": "No Change",
-      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
-      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
-    }
-  },
-  {
-    "id": "news-20261105-into-the-omniverse-how-developers-turn-ideas-int",
-    "date": "2026-11-05",
-    "source": "NVIDIA Blog",
-    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "companies": [
-      "NVDA"
-    ],
-    "tags": [],
-    "architecture_layer": "Financial",
-    "importance": "Low",
-    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
-    "impact": "Neutral",
-    "thesis_effect": "No Change",
-    "status": "Watch",
-    "impact_chain": {
-      "news_event": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "industry_link": "待人工判断",
-      "affected_companies": [
-        "NVDA"
       ],
       "affected_kpis": [
         "Nvidia / Google / Broadcom 架构路线"
