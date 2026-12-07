@@ -1,5 +1,563 @@
 [
   {
+    "id": "news-20261203-nvidia-s-gilad-shainer-the-network-connects-rack",
+    "date": "2026-12-03",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261203-light-switch-to-dimmer-nvidia-s-vladimir-troy-an",
+    "date": "2026-12-03",
+    "source": "NVIDIA Blog",
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261203-nvidia-s-sam-stanwyck-super-intelligence-simulat",
+    "date": "2026-12-03",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261203-nvidia-s-rory-kelleher-in-healthcare-ai-agents-h",
+    "date": "2026-12-03",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "why_it_matters": "这可能是需求、库存或价格风险信号，需要人工复核其对假设的影响。",
+    "impact": "Negative",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261202-8216-what-matters-is-doing-it-8217-us-department",
+    "date": "2026-12-02",
+    "source": "NVIDIA Blog",
+    "title": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+    "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Positive",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261202-nvidia-s-rev-lebaredian-america-s-factory-comeba",
+    "date": "2026-12-02",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-nvidia-s-kari-briski-open-models-are-driving-a-f",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-nvidia-s-justin-boitano-building-the-technology-",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-nvidia-s-ian-buck-america-s-si-infrastructure-is",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "Strengthen",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "Strengthen",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-nvidia-and-aws-bring-vera-rubin-to-general-avail",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "High",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "Strengthen",
+    "status": "Important",
+    "impact_chain": {
+      "news_event": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "Strengthen",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-nvidia-advances-wireless-networks-as-platforms-f",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-nvidia-geonemo-helps-developers-build-agents-to-",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-nvidia-expands-its-genesis-mission-work-with-new",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-patients-move-closer-to-better-treatments-as-nvi",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-from-factory-floors-to-farm-fields-robots-take-o",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+    "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-america-s-industrial-expansion-accelerates-with-",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+    "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Positive",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-nvidia-announces-model-risk-bench-to-help-identi",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
+    "id": "news-20261201-nvidia-strengthens-us-quantum-leadership-with-gr",
+    "date": "2026-12-01",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+    "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+    "companies": [
+      "NVDA"
+    ],
+    "tags": [],
+    "architecture_layer": "Financial",
+    "importance": "Low",
+    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
+    "impact": "Neutral",
+    "thesis_effect": "No Change",
+    "status": "Watch",
+    "impact_chain": {
+      "news_event": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "industry_link": "待人工判断",
+      "affected_companies": [
+        "NVDA"
+      ],
+      "affected_kpis": [
+        "Nvidia / Google / Broadcom 架构路线"
+      ],
+      "thesis_effect": "No Change",
+      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
+      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
+    }
+  },
+  {
     "id": "news-20261126-come-for-the-games-stay-for-the-community-with-g",
     "date": "2026-11-26",
     "source": "NVIDIA Blog",
@@ -5667,228 +6225,6 @@
       "industry_link": "待人工判断",
       "affected_companies": [
         "NVDA"
-      ],
-      "affected_kpis": [
-        "Nvidia / Google / Broadcom 架构路线"
-      ],
-      "thesis_effect": "No Change",
-      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
-      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
-    }
-  },
-  {
-    "id": "news-20260616-coherent-breaks-ground-on-expanded-texas-facilit",
-    "date": "2026-06-16",
-    "source": "NVIDIA Blog",
-    "title": "Coherent Breaks Ground on Expanded Texas Facility, Scaling AI’s Optical Backbone",
-    "url": "https://blogs.nvidia.com/blog/coherent-texas-ai-optical/",
-    "companies": [
-      "COHR"
-    ],
-    "tags": [
-      "InP"
-    ],
-    "architecture_layer": "Supply Chain",
-    "importance": "Low",
-    "summary_cn": "COHR 相关新闻涉及 InP：Coherent Breaks Ground on Expanded Texas Facility, Scaling AI’s Optical Backbone",
-    "why_it_matters": "这可能影响上游光源和 InP 供需格局，需要验证产能利用率、订单和利润弹性。",
-    "impact": "Neutral",
-    "thesis_effect": "Strengthen",
-    "status": "Watch",
-    "impact_chain": {
-      "news_event": "Coherent Breaks Ground on Expanded Texas Facility, Scaling AI’s Optical Backbone",
-      "industry_link": "InP 光芯片 / 供应链",
-      "affected_companies": [
-        "COHR"
-      ],
-      "affected_kpis": [
-        "Nvidia / Google / Broadcom 架构路线",
-        "InP 产能利用率",
-        "库存和预付款",
-        "毛利率变化"
-      ],
-      "thesis_effect": "Strengthen",
-      "thesis_reason": "这条新闻与 InP 供应链有关。InP 是高速光芯片和激光器的重要材料，如果供需紧张，可能影响 LITE / COHR 的收入和毛利率。",
-      "next_watch_item": "继续观察 InP 扩产、产能利用率、客户预付款和交付周期。"
-    }
-  },
-  {
-    "id": "news-20260616-hpe-ai-factory-with-nvidia-expands-for-the-era-o",
-    "date": "2026-06-16",
-    "source": "NVIDIA Blog",
-    "title": "HPE AI Factory With NVIDIA Expands for the Era of Agents",
-    "url": "https://blogs.nvidia.com/blog/hpe-ai-factory-agentic-enterprise/",
-    "companies": [
-      "NVDA"
-    ],
-    "tags": [],
-    "architecture_layer": "Financial",
-    "importance": "Low",
-    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：HPE AI Factory With NVIDIA Expands for the Era of Agents",
-    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
-    "impact": "Neutral",
-    "thesis_effect": "No Change",
-    "status": "Watch",
-    "impact_chain": {
-      "news_event": "HPE AI Factory With NVIDIA Expands for the Era of Agents",
-      "industry_link": "待人工判断",
-      "affected_companies": [
-        "NVDA"
-      ],
-      "affected_kpis": [
-        "Nvidia / Google / Broadcom 架构路线"
-      ],
-      "thesis_effect": "No Change",
-      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
-      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
-    }
-  },
-  {
-    "id": "news-20260616-fastest-largest-strongest-nvidia-blackwell-sweep",
-    "date": "2026-06-16",
-    "source": "NVIDIA Blog",
-    "title": "Fastest, Largest, Strongest: NVIDIA Blackwell Sweeps MLPerf Training 6.0",
-    "url": "https://blogs.nvidia.com/blog/blackwell-mlperf-training-6-0/",
-    "companies": [
-      "NVDA"
-    ],
-    "tags": [],
-    "architecture_layer": "Financial",
-    "importance": "Low",
-    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：Fastest, Largest, Strongest: NVIDIA Blackwell Sweeps MLPerf Training 6.0",
-    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
-    "impact": "Neutral",
-    "thesis_effect": "No Change",
-    "status": "Watch",
-    "impact_chain": {
-      "news_event": "Fastest, Largest, Strongest: NVIDIA Blackwell Sweeps MLPerf Training 6.0",
-      "industry_link": "待人工判断",
-      "affected_companies": [
-        "NVDA"
-      ],
-      "affected_kpis": [
-        "Nvidia / Google / Broadcom 架构路线"
-      ],
-      "thesis_effect": "No Change",
-      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
-      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
-    }
-  },
-  {
-    "id": "news-20260612-nvidia-blackwell-leads-on-first-agentic-ai-infra",
-    "date": "2026-06-12",
-    "source": "NVIDIA Blog",
-    "title": "NVIDIA Blackwell Leads on First Agentic AI Infrastructure Benchmark",
-    "url": "https://blogs.nvidia.com/blog/nvidia-blackwell-agentperf-artificial-analysis/",
-    "companies": [
-      "NVDA"
-    ],
-    "tags": [],
-    "architecture_layer": "Financial",
-    "importance": "Medium",
-    "summary_cn": "NVDA 相关新闻涉及 AI 光互联：NVIDIA Blackwell Leads on First Agentic AI Infrastructure Benchmark",
-    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
-    "impact": "Neutral",
-    "thesis_effect": "Strengthen",
-    "status": "Watch",
-    "impact_chain": {
-      "news_event": "NVIDIA Blackwell Leads on First Agentic AI Infrastructure Benchmark",
-      "industry_link": "待人工判断",
-      "affected_companies": [
-        "NVDA"
-      ],
-      "affected_kpis": [
-        "Nvidia / Google / Broadcom 架构路线"
-      ],
-      "thesis_effect": "Strengthen",
-      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
-      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
-    }
-  },
-  {
-    "id": "news-20260611-save-big-and-play-bigger-geforce-now-summer-sale",
-    "date": "2026-06-11",
-    "source": "NVIDIA Blog",
-    "title": "Save Big and Play Bigger: GeForce NOW Summer Sale Brings Major Membership Savings",
-    "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-summer-sale-2026/",
-    "companies": [],
-    "tags": [],
-    "architecture_layer": "Financial",
-    "importance": "Low",
-    "summary_cn": "相关公司 相关新闻涉及 AI 光互联：Save Big and Play Bigger: GeForce NOW Summer Sale Brings Major Membership Savings",
-    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
-    "impact": "Neutral",
-    "thesis_effect": "No Change",
-    "status": "Watch",
-    "impact_chain": {
-      "news_event": "Save Big and Play Bigger: GeForce NOW Summer Sale Brings Major Membership Savings",
-      "industry_link": "待人工判断",
-      "affected_companies": [
-        "LITE",
-        "COHR"
-      ],
-      "affected_kpis": [
-        "Nvidia / Google / Broadcom 架构路线"
-      ],
-      "thesis_effect": "No Change",
-      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
-      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
-    }
-  },
-  {
-    "id": "news-20260610-for-robotaxis-safety-must-be-built-in-not-bolted",
-    "date": "2026-06-10",
-    "source": "NVIDIA Blog",
-    "title": "For Robotaxis, Safety Must Be Built In, Not Bolted On",
-    "url": "https://blogs.nvidia.com/blog/halos-os-robotaxi-safety/",
-    "companies": [],
-    "tags": [],
-    "architecture_layer": "Financial",
-    "importance": "Low",
-    "summary_cn": "相关公司 相关新闻涉及 AI 光互联：For Robotaxis, Safety Must Be Built In, Not Bolted On",
-    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
-    "impact": "Neutral",
-    "thesis_effect": "No Change",
-    "status": "Watch",
-    "impact_chain": {
-      "news_event": "For Robotaxis, Safety Must Be Built In, Not Bolted On",
-      "industry_link": "待人工判断",
-      "affected_companies": [
-        "LITE",
-        "COHR"
-      ],
-      "affected_kpis": [
-        "Nvidia / Google / Broadcom 架构路线"
-      ],
-      "thesis_effect": "No Change",
-      "thesis_reason": "该新闻可能与 AI 光互联产业链有关，但需要人工判断其对投资假设的影响。",
-      "next_watch_item": "人工复核新闻来源、公司影响和相关 KPI。"
-    }
-  },
-  {
-    "id": "news-20260610-nvidia-accelerates-google-deepmind-s-diffusionge",
-    "date": "2026-06-10",
-    "source": "NVIDIA Blog",
-    "title": "NVIDIA Accelerates Google DeepMind’s DiffusionGemma for Local AI",
-    "url": "https://blogs.nvidia.com/blog/rtx-ai-garage-local-gemma-diffusion/",
-    "companies": [
-      "NVDA",
-      "GOOG"
-    ],
-    "tags": [],
-    "architecture_layer": "Financial",
-    "importance": "Low",
-    "summary_cn": "NVDA / GOOG 相关新闻涉及 AI 光互联：NVIDIA Accelerates Google DeepMind’s DiffusionGemma for Local AI",
-    "why_it_matters": "这可能与 AI 光互联产业链有关，但仍需人工判断具体影响。",
-    "impact": "Neutral",
-    "thesis_effect": "No Change",
-    "status": "Watch",
-    "impact_chain": {
-      "news_event": "NVIDIA Accelerates Google DeepMind’s DiffusionGemma for Local AI",
-      "industry_link": "待人工判断",
-      "affected_companies": [
-        "NVDA",
-        "GOOG"
       ],
       "affected_kpis": [
         "Nvidia / Google / Broadcom 架构路线"
